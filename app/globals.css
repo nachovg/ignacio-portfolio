@@ -1,4 +1,10 @@
 @import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-space-grotesk);
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -6,3 +12,4 @@ html {
 body {
   margin: 0;
 }
+
