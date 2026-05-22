@@ -5,7 +5,7 @@ export function TechStack() {
       <h2>Technical Stack</h2>
     
     {techStack.map((category)=>(
-        <div key={category.title}>
+        <div key={category.title} className="text-slate-900">
           <h3>{category.title}</h3>
 
           <ul>

@@ -27,7 +27,7 @@ export default function RootLayout({
 }>) {
   return (
     <html  className={`${inter.variable} ${spaceGrotesk.variable}`}>
-      <body>
+      <body className="bg-slate-50">
         <NavBar />
         {children}
         <Footer />
