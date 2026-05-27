@@ -3,6 +3,7 @@ import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import { NavBar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import MouseGlow from "@/components/ui/MouseGlow";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -28,6 +29,7 @@ export default function RootLayout({
   return (
     <html  className={`${inter.variable} ${spaceGrotesk.variable}`}>
       <body className="bg-slate-50">
+        <MouseGlow />
         <NavBar />
         {children}
         <Footer />

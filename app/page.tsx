@@ -9,7 +9,7 @@ import { Contact } from "@/components/sections/Contact";
 
 export default function Home() {
   return (
-     <main className="mx-auto max-w-5xl px-6 pt-24">
+     <main className="mx-auto pt-24">
       <Hero />
       <About />
       <TechStack /> 

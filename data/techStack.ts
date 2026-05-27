@@ -1,21 +1,55 @@
-import type { TechCategory } from "@/types";
+import {
+  SiReact,
+  SiTypescript,
+  SiJavascript,
+  SiHtml5,
+  SiCss,
+  SiNodedotjs,
+  SiExpress,
+  SiDocker,
+  SiGit,
+  SiGithubactions,
+  SiJira,
+  SiFigma,
+  SiTailwindcss
+} from "react-icons/si";
 
-export const techStack: TechCategory[]=[
-    {
-        title: "Frontend",
-        items: ["React", "React Native", "TypeScript", "JavaScript", "HTML", "CSS"]
-    },
-     {
-        title: "Backend",
-        items: ["Node.js", "Express", "Java", "REST APIs"]
-    },
-     {
-        title: "Cloud & DevOps",
-        items: ["AWS Lambda", "API Gateway", "S3", "RDS", "Cognito", "Docker"]
-    },
-     {
-        title: "Tools & Process",
-        items: ["Git", "GitHub Actions", "Jira", "Figma", "Agile/Scrum"]
-    },
-    
-]
+import { FaAws, FaJava } from "react-icons/fa";
+
+export const techStack = [
+  {
+    title: "Frontend",
+    items: [
+      { name: "React", icon: SiReact },
+      { name: "TypeScript", icon: SiTypescript },
+      { name: "JavaScript", icon: SiJavascript },
+      { name: "HTML", icon: SiHtml5 },
+      { name: "CSS", icon: SiCss },
+      { name: "Tailwind", icon: SiTailwindcss }
+    ],
+  },
+  {
+    title: "Backend",
+    items: [
+      { name: "Node.js", icon: SiNodedotjs },
+      { name: "Java", icon: FaJava },
+      { name: "REST APIs", icon: SiExpress },
+    ],
+  },
+  {
+    title: "Cloud & DevOps",
+    items: [
+      { name: "AWS", icon: FaAws },
+      { name: "Docker", icon: SiDocker },
+      { name: "Git", icon: SiGit },
+      { name: "GitHub Actions", icon: SiGithubactions },
+    ],
+  },
+  {
+    title: "Tools & Process",
+    items: [
+      { name: "Jira", icon: SiJira },
+      { name: "Agile/Scrum", icon: SiJira },
+    ],
+  },
+];
