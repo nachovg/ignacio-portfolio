@@ -44,7 +44,7 @@ export function Hero() {
   const opacity = Math.max(1 - scrollY / 400, 0);
 
   return (
-   <section className="px-6 pt-32 pb-24" id="hero" ref={heroRef}>
+   <section className="px-6 pt-32 pb-24" id="home" ref={heroRef}>
 
   <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2">
     <div  style={{

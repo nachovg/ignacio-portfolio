@@ -8,7 +8,7 @@ export type experienceItem = {
     company?: string;
     period: string; 
     description: string; 
-    highlights: string[]; 
+    direction: string; 
     technologies: string[];
 };
 

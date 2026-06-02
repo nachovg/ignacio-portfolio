@@ -2,7 +2,7 @@ import { techStack } from "@/data/techStack";
 
 export function TechStack() {
   return (
-    <section id="stack" className="w-full bg-slate-50 px-6 py-24">
+    <section id="tech-stack" className="w-full bg-slate-50 px-6 py-24">
       <div className="mx-auto max-w-6xl">
         <h2 className="text-4xl font-bold tracking-tight text-emerald-600">
           Stack

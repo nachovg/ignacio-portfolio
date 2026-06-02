@@ -3,6 +3,17 @@
 @theme {
   --font-sans: var(--font-inter);
   --font-display: var(--font-space-grotesk);
+
+  --animate-spin-once: spin-once 0.8s ease-in-out 1;
+
+  @keyframes spin-once {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
 }
 
 html {
