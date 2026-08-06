@@ -84,8 +84,8 @@ export function Hero() {
       </div>
     </div>
 
-      <div className="flex justify-center md:justify-end">
-        <div className="h-100 w-70 overflow-hidden bg-white">
+      <div className="flex justify-center md:justify-end w-full">
+        <div className="overflow-hidden bg-white">
           <Image
             style={{
             transform: `translateY(-${moveY}px)`,
@@ -94,8 +94,8 @@ export function Hero() {
             src="/profile_pic.png"
             alt="Portfolio visual"
             className="bg-slate-50 h-full transition-transform"
-            width={280}
-            height={400}
+            width={500}
+            height={500}
             priority
           />
         </div>
