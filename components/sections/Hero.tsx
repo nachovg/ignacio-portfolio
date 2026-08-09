@@ -38,8 +38,6 @@ export function Hero() {
     return () => observer.disconnect();
   }, []);
 
-
-
   const moveY = Math.min(scrollY * 0.25, 120);
   const opacity = Math.max(1 - scrollY / 400, 0);
 
@@ -84,16 +82,12 @@ export function Hero() {
       </div>
     </div>
 
-      <div className="flex justify-center md:justify-end w-full">
-        <div className="overflow-hidden bg-white">
+      <div className="flex justify-center md:justify-end w-full ">
+        <div className="overflow-hidden">
           <Image
-            style={{
-            transform: `translateY(-${moveY}px)`,
-            opacity,
-          }}
             src="/profile_pic.png"
             alt="Portfolio visual"
-            className="bg-slate-50 h-full transition-transform"
+            className="h-full transition-transform"
             width={500}
             height={500}
             priority

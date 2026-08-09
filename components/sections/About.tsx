@@ -5,10 +5,9 @@ import { useState, useEffect, useRef  } from "react";
 const color = "#059669";
 
 export function About(){
-      const [isHovered, setIsHovered] = useState(false);
       const [positionX, setPositionX] = useState(0);
       const [percentage, setPercentage] = useState(0);
-      const [textOpacity, setTextOpacity] = useState(1);
+      const [textOpacity, setTextOpacity] = useState(100);
 
       const ref = useRef<HTMLDivElement>(null);
 
@@ -19,6 +18,9 @@ export function About(){
         setTextOpacity(percentage);
         };
 
+        const handleClick = () => {
+            setTextOpacity(100);
+        }
 
        useEffect(() => {
             if (!ref.current) return;
@@ -27,10 +29,8 @@ export function About(){
         }, []);
 
     return(
-        <section id="about" className="flex min-h-screen w-full items-center ">
-
-            <div className="bg-emerald-600 flex-direction:column w-full items-center justify-center py-20 px-20">
-                
+        <section id="about" className="flex min-h-screen">
+            <div className="bg-emerald-600 flex-direction:column w-full items-center justify-center py-20 px-10">
                  <div className="flex w-full items-center justify-center">
                    <h1 className={`text-9xl font-bold bg-clip-text text-transparent`} 
                         style={{
@@ -38,7 +38,7 @@ export function About(){
                                 #059669 ${percentage}%,
                                 #FFFFFF ${percentage}%)`
                         }} 
-                        onMouseMove={handleMouseMove} ref={ref}>About .</h1>
+                        onMouseMove={handleMouseMove} onClick={handleClick} ref={ref}>About .</h1>
             </div>
                 
                 <p className="text-2xl text-justify w-full text-emerald-900 pt-20" style={{color: `rgb(250 250 250/ ${textOpacity}%)`}} > I am a <b>Front-End / Full-Stack Engineer</b> with 6+ years of experience building enterprise web and mobile applications, mainly in digital <b>banking and financial services</b> environments.
